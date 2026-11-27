@@ -10,6 +10,8 @@
 | 프로젝트 | 한 줄 요약 | 핵심 결과 |
 |---|---|---|
 | [🛰️ 자연어 기반 위성사진 유사 사례 검색](https://github.com/kookmin-sw/capstone-2025-33) | 레이블 없는 위성사진에 대해, 시간적 인접성을 이용해 학습 쌍을 직접 구성하고 ViT+LoRA를 Triplet Loss로 파인튜닝 | Recall@100 **2배 이상** 향상 · **KCC 2025 학부생 부문 우수상·장려상** |
+| [🏭 SECOM 반도체 공정 불량 탐지](https://github.com/anna030608/SECOM-Defect-Detection) | 590개 센서·불량률 6.6% 공정 데이터에서 시간순 검증, 비용 기반 판정 기준, SHAP·놓친 불량 분석, drift·재학습 전략 비교 (MLflow 실험 관리) | PR-AUC 기준 평가 · 대시보드 |
+| [💬 보험 약관 RAG 예상 보험금 안내](https://github.com/anna030608/Insurance-RAG) | 약관 검색 + 조건 추출 + 공제금액 계산 RAG, 지급 사례 12건으로 검색·계산·답변 품질 평가 체계 설계 (팀장) | 내부 평가 약 70 → 76점대 |
 | [🗺️ OSINT·GEOINT 위성 촬영 의사결정 지원](https://github.com/anna030608/DS8_SIA_Project) | 뉴스 이벤트 급증 탐지 → 우선순위 점수 → 좌표 검증 → 위성 통과 계산 → 대시보드 (팀장) | 정답 위기 사건 20건으로 가중치 검증, 지도 대시보드 완성 |
 | [🎬 AutoInt 추천 시스템](https://github.com/anna030608/AutoInt-Recsys) | MovieLens 기반 AutoInt / AutoInt+MLP 구현과 하이퍼파라미터 실험 회고 | NDCG 0.662 · Streamlit 데모 |
 
